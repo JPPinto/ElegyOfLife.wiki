@@ -1,4 +1,4 @@
-Style Attributes
+##Style Attributes
 
 Again, consistency is key. Define that consistency here. What kind of instruments do you want to use in your music? Any particular tempo, key? Influences, genre? Mood?
 
