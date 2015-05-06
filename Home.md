@@ -22,6 +22,8 @@ Action-adventure game: “An action-adventure game can be defined as a game with
 
 ##Target rating
 
+![PEGI 12](http://level5ia.com/blackbox/assets/img/games/liberation-maiden/pegi_12_2.png)
+
 ##Target platform and HW requirements
 
 **Minimum requirements**: PC with Windows 7 64-bit, 8 GB RAM and a quad-core Intel or AMD processor, and a DX11 compatible video card. 
