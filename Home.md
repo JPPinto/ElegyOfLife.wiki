@@ -1,6 +1,7 @@
 ##Premise (high concept)
 
 Set in a kingdom where the lives of the inhabitants depend on a song, Elegy of Life is an action adventure game based on exploring and clearing dungeons in hopes of saving your home land. Played from a third person perspective in 3D, the player takes on the role of a young amnesiac character, wielding simply a rapier that they must use to ward off enemies. The player's objective is to make their way through dungeons to acquire the pieces they need to complete a weapon that will prove essential to defeat the villain: the composer who set a curse on this kingdom. The curse made it so that the people could only stay alive if they heard a song - a song dubbed, fittingly, the Elegy of Life. If they did not listen to it for too long, they would slowly grow weaker, and eventually die. But even the people don't know this - for them, it's just a song that is stuck in their head.
+
 The player will also feel its effects, and will have to make use of an instrument to keep themselves alive. Their life power (their Health Points) will slowly drain away otherwise. The main character has a part of the song, and can acquire more by talking to certain people, or other means we have yet to determine.
 
 ##Player motivation
@@ -21,18 +22,22 @@ Action-adventure game: “An action-adventure game can be defined as a game with
 
 ##Target rating
 
-Target platform and HW requirements
-Minimum requirements: PC with Windows 7 64-bit, 8 GB RAM and a quad-core Intel or AMD processor, and a DX11 compatible video card. 
+##Target platform and HW requirements
+
+**Minimum requirements**: PC with Windows 7 64-bit, 8 GB RAM and a quad-core Intel or AMD processor, and a DX11 compatible video card. 
 
 ##License
 
 
 **Creative Commons**
+
 *Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)*
 
-Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
-NonCommercial — You may not use the material for commercial purposes.
-NoDerivatives — If you remix, transform, or build upon the material, you may not distribute the modified material.
+*Attribution* — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+
+*NonCommercial* — You may not use the material for commercial purposes.
+
+*NoDerivatives* — If you remix, transform, or build upon the material, you may not distribute the modified material.
 
 ##Competitive analysis
 
