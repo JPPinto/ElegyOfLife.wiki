@@ -17,12 +17,10 @@ a. Catch me if you can, Start Game, How to Play,
 
 ##Controls
 ### Movement
-![Down](http://www.wpclipart.com/computer/keyboard_keys/arrow_keys/computer_key_Arrow_Down.png)
-![Up](http://www.wpclipart.com/computer/keyboard_keys/arrow_keys/computer_key_Arrow_Up.png)
-![Left](http://www.wpclipart.com/computer/keyboard_keys/arrow_keys/computer_key_Arrow_Left.png)
-![Right](http://www.wpclipart.com/computer/keyboard_keys/arrow_keys/computer_key_Arrow_Right.png)
+![Arrows](http://static.vecteezy.com/system/resources/previews/000/037/061/original/arrow_keys-01.jpg)
+
 #### Run
-![Shift](http://www.wpclipart.com/computer/keyboard_keys/large_keys/computer_key_Shift.png)
+![Shift](https://pbs.twimg.com/profile_images/378800000085802143/78a3e5a94e4f9cb78da47a01edc12423.jpeg)
 ##Mechanics
 
 Are there any interesting mechanics? If so, how are you going to accomplish them? Physics, algorithms, etc.
