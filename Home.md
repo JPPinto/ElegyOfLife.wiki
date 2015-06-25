@@ -1,8 +1,10 @@
 ##Welcome to the ElegyOfLife wiki!
 
-Grupo 1 -  Faculdade de Engenhara da Universidade do Porto (FEUP)
+**You can navigate in the wiki using the sidebar index.**
 
 ##Team:
+
+*Grupo 1*
 
 * Daniel Pereira
 * João Pedro Dias
