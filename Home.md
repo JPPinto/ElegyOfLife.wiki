@@ -1,5 +1,7 @@
 ##Welcome to the ElegyOfLife wiki!
 
+![logo](http://imgur.com/Pr04mXJ)
+
 **You can navigate in the wiki using the sidebar index.**
 
 ##Team:
