@@ -1,6 +1,6 @@
 ##Welcome to the ElegyOfLife wiki!
 
-![logo](http://imgur.com/Pr04mXJ)
+![logo](http://imgur.com/Pr04mXJ.png)
 
 **You can navigate in the wiki using the sidebar index.**
 
